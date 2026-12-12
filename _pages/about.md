@@ -25,7 +25,17 @@ My research lies at the intersection of AI and computational cognitive neuroscie
 
 As a first step, I proposed non-parametric hierarchical clustering algorithms inspired by human visual perception. Based on Gestalt principles, the algorithms quantify proximity and continuity as adaptive merging criteria, so that structure is built bottom-up from local cues. They address long-standing challenges in clustering: determining the number of clusters, handling poorly-separated data, and adapting to arbitrary-shape distributions. This work has been published in IEEE TPAMI, Pattern Recognition, and Pattern Recognition Letters.
 
-<span class='anchor' id='-publications'></span>
+<span class='anchor' id='news'></span>
+
+# 🔥 News
+
+- *2026.07*: Joined the Neural Computation and Control Laboratory at SUSTech as a Postdoctoral Researcher.
+- *2026*: Gauging-β accepted by *Pattern Recognition*.
+- *2026*: "Clustering Criteria: What Defines a Good Cluster?" accepted by *Pattern Recognition Letters*.
+- *2025.11*: Joined the Cumming School of Medicine, University of Calgary, as a Postdoctoral Associate.
+- *2025*: Gauging-δ published in *IEEE TPAMI*.
+
+<span class='anchor' id='publications'></span>
 
 # 📝 Main Publications
 
@@ -70,11 +80,15 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 - Huidong Wang*, **Jinli Yao**, Jun Yan, and Mingguang Dong, "An Extended TOPSIS Method Based on Gaussian Interval Type-2 Fuzzy Set", *International Journal of Fuzzy Systems*, vol. 21, pp. 1831‒1843, 2019.
 - Huidong Wang*, **Jinli Yao**, and Xiaoyun Zhang, "A New Multi-attribute Decision Making Method Based on Interval Normal Type-2 Fuzzy Numbers", *2018 International Conference on Fuzzy Theory and Its Applications (iFUZZY 2018)*, Daegu, Korea, pp. 136‒141, 2018.
 
+<span class='anchor' id='experience'></span>
+
 # 💼 Experience
 
 - 2026.07 – present, Postdoctoral Researcher, Neural Computation and Control Laboratory, Southern University of Science and Technology (Prof. Quanying Liu)
 - 2025.11 – 2026.04, Postdoctoral Associate, Cumming School of Medicine, University of Calgary (Prof. Hude Quan, Prof. Cathy Eastwood)
 - 2019.07 – 2019.08, Research Intern, Concordia University (Prof. Jun Yan)
+
+<span class='anchor' id='educations'></span>
 
 # 📖 Educations
 
@@ -82,6 +96,8 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 - Certificate, Business and Accounting Program, Queensland University of Technology, 2019.12 – 2020.03
 - M.Sc. in Management Science and Engineering, Shandong University of Finance and Economics, 2018.09 – 2021.06
 - B.Sc. in Management Science, Tianjin University of Finance and Economics, 2014.09 – 2018.06
+
+<span class='anchor' id='honors-and-awards'></span>
 
 # 🎖 Honors and Awards
 - 2021–2024 Graduate Scholarship (CAD $60,000), Concordia University
@@ -93,6 +109,8 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 - 2019 President's Graduate Scholarship, SDUFE
 - Graduates' Innovation Grants, SDUFE
 - 2017 Second-class Academic Scholarship, TUFE
+
+<span class='anchor' id='service'></span>
 
 # 🧑‍⚖️ Service
 
