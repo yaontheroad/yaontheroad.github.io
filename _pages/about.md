@@ -64,7 +64,7 @@ Clustering is, at its core, how a perceiver discovers structure in unlabeled exp
 
 *Pattern Recognition*, vol. 171, Part A, 112128, 2026.
 
-[**[Paper]**](https://doi.org/10.1016/j.patcog.2025.112128)
+[**[Paper]**](https://doi.org/10.1016/j.patcog.2025.112128) &nbsp; [**[Code]**](https://github.com/design-zeng/Gauging-beta)
 
 </div>
 </div>
