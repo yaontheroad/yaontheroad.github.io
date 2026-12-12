@@ -102,13 +102,8 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 # 🎖 Honors and Awards
 - 2021–2024 Graduate Scholarship (CAD $60,000), Concordia University
 - 2021 International Tuition Award of Excellence (CAD $43,211), Concordia University
-- 2022 Conference Travel Funding, Concordia University Graduate Student Association
-- 2019 Graduate Student Research Grants (USD $3,372), IEEE Computational Intelligence Society
-- 2021 Outstanding Graduate & Outstanding Master's Thesis, SDUFE
-- 2019, 2020 First-class Scholarship of Excellent Graduate Students, SDUFE
-- 2019 President's Graduate Scholarship, SDUFE
-- Graduates' Innovation Grants, SDUFE
-- 2017 Second-class Academic Scholarship, TUFE
+- 2019 Graduate Student Research Grant (USD $3,372), IEEE Computational Intelligence Society
+- 2017–2021 Outstanding Graduate, Outstanding Master's Thesis, President's Graduate Scholarship, and First-class Scholarships, SDUFE & TUFE
 
 <span class='anchor' id='service'></span>
 
