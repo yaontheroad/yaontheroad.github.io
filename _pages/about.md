@@ -25,6 +25,8 @@ My research lies at the intersection of AI and computational cognitive neuroscie
 
 As a first step, I proposed non-parametric hierarchical clustering algorithms inspired by human visual perception. Based on Gestalt principles, the algorithms quantify proximity and continuity as adaptive merging criteria, so that structure is built bottom-up from local cues. They address long-standing challenges in clustering: determining the number of clusters, handling poorly-separated data, and adapting to arbitrary-shape distributions. This work has been published in IEEE TPAMI, Pattern Recognition, and Pattern Recognition Letters.
 
+Clustering is, at its core, how a perceiver discovers structure in unlabeled experience, the same ability that lets humans form concepts from only a few examples. Building on this, my current work at SUSTech moves from perceptual grouping to learned representations: I study how brains and artificial neural networks form compositional, reusable representations that support rapid generalization to new tasks.
+
 <span class='anchor' id='news'></span>
 
 # 🔥 News
