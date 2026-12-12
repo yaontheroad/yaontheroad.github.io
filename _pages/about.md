@@ -21,34 +21,54 @@ I am a Postdoctoral Researcher at the Neural Computation and Control Laboratory,
 
 <!-- working on predictive modeling with real-world healthcare data. -->
 
-My research lies at the intersection of cognitive neuroscience, artificial intelligence, and NeuroAI. The core question that drives me is: *how do humans rapidly adapt to new environments from limited experience, and compose, reuse, and generalize what they have learned?* Drawing inspiration from human perception and cognition, I aim to design machine intelligence systems that can keep learning and evolving in open-ended environments.
+My research lies at the intersection of AI and computational cognitive neuroscience. The core question that drives me is: *how do humans rapidly adapt to new environments from limited experience, and compose, reuse, and generalize what they have learned?* Drawing inspiration from human perception and cognition, I aim to design machine intelligence systems that can keep learning and evolving in open-ended environments.
 
 As a first step, I proposed non-parametric hierarchical clustering algorithms inspired by human visual perception. Based on Gestalt principles, the algorithms quantify proximity and continuity as adaptive merging criteria, so that structure is built bottom-up from local cues. They address long-standing challenges in clustering: determining the number of clusters, handling poorly-separated data, and adapting to arbitrary-shape distributions. This work has been published in IEEE TPAMI, Pattern Recognition, and Pattern Recognition Letters.
 
-# 📝 Main Publications 
+<span class='anchor' id='-publications'></span>
 
-### Journal
+# 📝 Main Publications
 
-- **Jinli Yao** and Yong Zeng*, “Clustering Criteria: What Defines a Good Cluster?”.
-  Pattern Recognition Letters, vol. 201, pp. 103‒108, 2026.
-- **Jinli Yao** and Yong Zeng*, “Gauging-β: Border-aware Hierarchical Clustering Based on Density and Proximity”.
-  Pattern Recognition, vol. 171, Part A, 112128, 2026.
-- **Jinli Yao**, Jie Pan, and Yong Zeng*, “Gauging-δ: A Non-parametric Hierarchical Clustering Algorithm”.
-  IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 47, no. 6, pp. 4897‒4907, 2025.
-- Huidong Wang*, **Jinli Yao**, Xiaoyun Zhang, and Yao Zhang, “An Area Similarity Measure for Trapezoidal
-  Interval Type-2 Fuzzy Sets and Its Application to Service Quality Evaluation”, International Journal of
-  Fuzzy Systems, vol.23, pp. 2252‒2269, 2021. 
-- Huidong Wang*, **Jinli Yao**, Jun Yan, and Mingguang Dong, “An Extended TOPSIS Method Based on
-  Gaussian Interval Type-2 Fuzzy Set”, International Journal of Fuzzy Systems, vol.21, pp. 1831‒1843,
-  Sept., 2019.
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letters 2026</div><img src='images/500x300.png' alt="Clustering Criteria" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-### Conferences
+**Clustering Criteria: What Defines a Good Cluster?**
 
-- Huidong Wang* and **Jinli Yao**, “An Improved Deep Convolutional Fuzzy System for Classification Problems,”
-  2020 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE), Glasgow, UK, July, 2020.
-- Huidong Wang*, **Jinli Yao**, and Xiaoyun Zhang, “A New Multi-attribute Decision Making Method Based
-  on Interval Normal Type-2 Fuzzy Numbers”, 2018 International Conference on Fuzzy Theory and Its
-  Applications (iFUZZY 2018), Daegu, Korea (South), pp.136-141, Nov., 2018
+**Jinli Yao** and Yong Zeng*
+
+*Pattern Recognition Letters*, vol. 201, pp. 103‒108, 2026.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2026</div><img src='images/500x300.png' alt="Gauging-β" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Gauging-β: Border-aware Hierarchical Clustering Based on Density and Proximity**
+
+**Jinli Yao** and Yong Zeng*
+
+*Pattern Recognition*, vol. 171, Part A, 112128, 2026.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><img src='images/500x300.png' alt="Gauging-δ" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Gauging-δ: A Non-parametric Hierarchical Clustering Algorithm**
+
+**Jinli Yao**, Jie Pan, and Yong Zeng*
+
+*IEEE Transactions on Pattern Analysis and Machine Intelligence*, vol. 47, no. 6, pp. 4897‒4907, 2025.
+
+</div>
+</div>
+
+- Huidong Wang*, **Jinli Yao**, Xiaoyun Zhang, and Yao Zhang, "An Area Similarity Measure for Trapezoidal Interval Type-2 Fuzzy Sets and Its Application to Service Quality Evaluation", *International Journal of Fuzzy Systems*, vol. 23, pp. 2252‒2269, 2021.
+- Huidong Wang* and **Jinli Yao**, "An Improved Deep Convolutional Fuzzy System for Classification Problems", *2020 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)*, Glasgow, UK, 2020.
+- Huidong Wang*, **Jinli Yao**, Jun Yan, and Mingguang Dong, "An Extended TOPSIS Method Based on Gaussian Interval Type-2 Fuzzy Set", *International Journal of Fuzzy Systems*, vol. 21, pp. 1831‒1843, 2019.
+- Huidong Wang*, **Jinli Yao**, and Xiaoyun Zhang, "A New Multi-attribute Decision Making Method Based on Interval Normal Type-2 Fuzzy Numbers", *2018 International Conference on Fuzzy Theory and Its Applications (iFUZZY 2018)*, Daegu, Korea, pp. 136‒141, 2018.
 
 # 💼 Experience
 
