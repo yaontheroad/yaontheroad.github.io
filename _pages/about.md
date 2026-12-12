@@ -63,7 +63,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><img src='images/500x300.png' alt="Gauging-δ" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><img src='images/papers/gauging-delta.png' alt="Gauging-δ" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Gauging-δ: A Non-parametric Hierarchical Clustering Algorithm**
