@@ -39,7 +39,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 
 # 📝 Main Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letters 2026</div><img src='images/500x300.png' alt="Clustering Criteria" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letters 2026</div><img src='images/papers/clustering-criteria.png' alt="Clustering Criteria" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Clustering Criteria: What Defines a Good Cluster?**
