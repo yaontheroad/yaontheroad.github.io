@@ -87,28 +87,6 @@
 
 }
 
-/* Wide figures: text on top, full-width figure below */
-.paper-box.paper-box-wide {
-    .paper-box-text {
-        order: 1;
-        width: 100%;
-        max-width: 100%;
-        padding-left: 0;
-    }
-    .paper-box-image {
-        order: 2;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-        justify-content: center;
-        margin-top: 1em;
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    }
-}
-
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
