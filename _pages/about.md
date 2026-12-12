@@ -50,6 +50,8 @@ Clustering is, at its core, how a perceiver discovers structure in unlabeled exp
 
 *Pattern Recognition Letters*, vol. 201, pp. 103‒108, 2026.
 
+[**[Paper]**](https://doi.org/10.1016/j.patrec.2026.01.011)
+
 </div>
 </div>
 
@@ -62,6 +64,8 @@ Clustering is, at its core, how a perceiver discovers structure in unlabeled exp
 
 *Pattern Recognition*, vol. 171, Part A, 112128, 2026.
 
+[**[Paper]**](https://doi.org/10.1016/j.patcog.2025.112128)
+
 </div>
 </div>
 
@@ -73,6 +77,8 @@ Clustering is, at its core, how a perceiver discovers structure in unlabeled exp
 **Jinli Yao**, Jie Pan, and Yong Zeng*
 
 *IEEE Transactions on Pattern Analysis and Machine Intelligence*, vol. 47, no. 6, pp. 4897‒4907, 2025.
+
+[**[Paper]**](https://doi.org/10.1109/TPAMI.2025.3545573) &nbsp; [**[Code]**](https://github.com/design-zeng/Gauging-delta)
 
 </div>
 </div>
