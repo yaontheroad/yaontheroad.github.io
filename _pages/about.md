@@ -39,7 +39,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 
 # 📝 Main Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letters 2026</div><img src='images/papers/clustering-criteria.png' alt="Clustering Criteria" width="100%"></div></div>
+<div class='paper-box paper-box-wide'><div class='paper-box-image'><div><div class="badge">PR Letters 2026</div><img src='images/papers/clustering-criteria.png' alt="Clustering Criteria"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Clustering Criteria: What Defines a Good Cluster?**
@@ -51,7 +51,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2026</div><img src='images/papers/gauging-beta.png' alt="Gauging-β" width="100%"></div></div>
+<div class='paper-box paper-box-wide'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2026</div><img src='images/papers/gauging-beta.png' alt="Gauging-β"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Gauging-β: Border-aware Hierarchical Clustering Based on Density and Proximity**
@@ -63,7 +63,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><img src='images/papers/gauging-delta.png' alt="Gauging-δ" width="100%"></div></div>
+<div class='paper-box paper-box-wide'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><img src='images/papers/gauging-delta.png' alt="Gauging-δ"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Gauging-δ: A Non-parametric Hierarchical Clustering Algorithm**
