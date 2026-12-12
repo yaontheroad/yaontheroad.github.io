@@ -51,7 +51,7 @@ As a first step, I proposed non-parametric hierarchical clustering algorithms in
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2026</div><img src='images/500x300.png' alt="Gauging-β" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2026</div><img src='images/papers/gauging-beta.png' alt="Gauging-β" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Gauging-β: Border-aware Hierarchical Clustering Based on Density and Proximity**
